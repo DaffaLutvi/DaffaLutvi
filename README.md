@@ -4,7 +4,7 @@
 [![Universitas Nusa Putra](https://img.shields.io/badge/Universitas%20Nusa%20Putra-Informatika-0B0B0B?style=for-the-badge&logo=googlescholar&logoColor=white)](https://github.com/DaffaLutvi)
 [![Avengers Doomsday](https://img.shields.io/badge/Avengers-Doomsday-4CAF50?style=for-the-badge&logo=marvel&logoColor=white)](https://github.com/DaffaLutvi)
 
-![Daffa Lutvi Mahendra — profile card](assets/profile-card-doom.svg)
+![Daffa Lutvi Mahendra — profile card](assets/profile-card-doom.png)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7CFC00&center=true&vCenter=true&width=435&lines=Informatics+Student;Full-Stack+Developer;Mobile+%26+IoT+Builder)](https://git.io/typing-svg)
 
