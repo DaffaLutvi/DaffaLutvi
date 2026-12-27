@@ -1,12 +1,12 @@
-![Daffa Lutvi Mahendra — S.H.I.E.L.D. headquarters office banner](assets/banner-shield.jpg)
+![Daffa Lutvi Mahendra — Doom Throne Room, Avengers Doomsday](assets/banner-doom.gif)
 
-[![CeKost](https://img.shields.io/badge/CeKost-Live%20Demo-0B3D91?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cekost.my.id)
-[![Universitas Nusa Putra](https://img.shields.io/badge/Universitas%20Nusa%20Putra-Informatika-0B1026?style=for-the-badge&logo=googlescholar&logoColor=white)](https://github.com/DaffaLutvi)
-[![Agent Status](https://img.shields.io/badge/Status-Active%20Agent-00B4D8?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/DaffaLutvi)
+[![CeKost](https://img.shields.io/badge/CeKost-Live%20Demo-1B5E20?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cekost.my.id)
+[![Universitas Nusa Putra](https://img.shields.io/badge/Universitas%20Nusa%20Putra-Informatika-0B0B0B?style=for-the-badge&logo=googlescholar&logoColor=white)](https://github.com/DaffaLutvi)
+[![Avengers Doomsday](https://img.shields.io/badge/Avengers-Doomsday-4CAF50?style=for-the-badge&logo=marvel&logoColor=white)](https://github.com/DaffaLutvi)
 
-![Daffa Lutvi Mahendra — profile card](assets/profile-card.svg)
+![Daffa Lutvi Mahendra — profile card](assets/profile-card-doom.svg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=435&lines=Informatics+Student;Full-Stack+Developer;Mobile+%26+IoT+Builder)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7CFC00&center=true&vCenter=true&width=435&lines=Informatics+Student;Full-Stack+Developer;Mobile+%26+IoT+Builder)](https://git.io/typing-svg)
 
 ## Halo, saya Daffa
 
@@ -14,7 +14,7 @@ Mahasiswa Informatika di **Universitas Nusa Putra** yang membangun aplikasi web,
 
 Saat ini saya banyak bekerja dengan **React, Node.js, Flutter, Python, dan ESP32**, sambil mendalami cloud deployment dan machine learning.
 
-## 🛡️ Proyek unggulan
+## 👑 Proyek unggulan
 
 | Proyek | Tentang | Teknologi | Tautan |
 | --- | --- | --- | --- |
@@ -42,14 +42,16 @@ Saat ini saya banyak bekerja dengan **React, Node.js, Flutter, Python, dan ESP32
 
 ## 📊 Statistik GitHub
 
-![GitHub stats](https://anya-github-stats.vercel.app/api/stats?username=DaffaLutvi&theme=ocean_dark&show_icons=true)
-![Top Langs](https://anya-github-stats.vercel.app/api/langstack?username=DaffaLutvi&theme=ocean_dark)
-![GitHub streak](https://anya-github-stats.vercel.app/api/streak?username=DaffaLutvi&theme=ocean_dark)
-![Contribution activity](https://anya-github-stats.vercel.app/api/contribution-act?username=DaffaLutvi&theme=ocean_dark)
+![GitHub stats](https://anya-github-stats.vercel.app/api/stats?username=DaffaLutvi&theme=dark&show_icons=true)
+![Top Langs](https://anya-github-stats.vercel.app/api/langstack?username=DaffaLutvi&theme=dark)
+![GitHub streak](https://anya-github-stats.vercel.app/api/streak?username=DaffaLutvi&theme=dark)
+![Contribution activity](https://anya-github-stats.vercel.app/api/contribution-act?username=DaffaLutvi&theme=dark)
 ![Productive time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=DaffaLutvi&theme=github_dark&utcOffset=7)
 
 ---
 
-![Profile views](https://komarev.com/ghpvc/?username=DaffaLutvi&style=flat-square&color=00B4D8)
+![Profile views](https://komarev.com/ghpvc/?username=DaffaLutvi&style=flat-square&color=4CAF50)
 
 Terbuka untuk kolaborasi proyek, magang, dan kesempatan belajar di bidang pengembangan perangkat lunak.
+
+<sub>Banner: "Doom Throne Room 4k Live Wallpaper | Avengers Doomsday" oleh Gurjot Logs (YouTube) — dipakai sebagai banner profil.</sub>
