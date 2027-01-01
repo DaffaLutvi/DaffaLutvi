@@ -40,11 +40,10 @@ Saat ini saya banyak bekerja dengan **React, Node.js, Flutter, Python, dan ESP32
 ## 📊 Statistik GitHub
 
 <p align="center">
-  <img height="170" alt="GitHub stats" src="https://anya-github-stats.vercel.app/api/stats?username=DaffaLutvi&theme=dark&show_icons=true">
-  <img height="170" alt="Top languages" src="https://anya-github-stats.vercel.app/api/langstack?username=DaffaLutvi&theme=dark">
+  <img width="60%" alt="GitHub stats" src="https://anya-github-stats.vercel.app/api/stats?username=DaffaLutvi&theme=dark&show_icons=true">
 </p>
 <p align="center">
-  <img alt="GitHub streak" src="https://anya-github-stats.vercel.app/api/streak?username=DaffaLutvi&theme=dark">
+  <img width="100%" alt="Top languages" src="https://anya-github-stats.vercel.app/api/langstack?username=DaffaLutvi&theme=dark">
 </p>
 
 ---
